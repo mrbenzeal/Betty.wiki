@@ -1,4 +1,5 @@
 Welcome to the Betty wiki!
+
 Introduction
 This document describes the C coding style for [Holberton School](https://www.holbertonschool.com/).
 Coding style is very personal, and we won't force our views on anybody.
@@ -17,6 +18,7 @@ Summary
 0.3 - [References](https://github.com/holbertonschool/Betty/wiki/References)
 
 1. Coding style
+
 1.1 - [Indentation](https://github.com/holbertonschool/Betty/wiki/Indentation)
 
 1.2 - [Breaking long lines and strings](https://github.com/holbertonschool/Betty/wiki/Breaking-long-lines-and-strings)
@@ -36,11 +38,13 @@ Summary
 1.9 - [Header files](https://github.com/holbertonschool/Betty/wiki/Header-files)
 
 2. Documentation
+
 2.1 - [Functions](https://github.com/holbertonschool/Betty/wiki/Documentation:-Functions)
 
 2.2 - [Data structures](https://github.com/holbertonschool/Betty/wiki/Documentation:-Data-structures)
 
 3. Tools
+
 3.1 - [Emacs](https://github.com/holbertonschool/Betty/wiki/Tools:-Emacs)
 
 3.2 - [Vim](https://github.com/holbertonschool/Betty/wiki/Tools:-Vim)
